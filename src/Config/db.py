@@ -8,3 +8,5 @@ DB_NAME = os.getenv("DB_NAME","")
 
 client = AsyncIOMotorClient(MONGO_URL)
 monoDb = client[DB_NAME]
+
+user_collection = monoDb["users"]
